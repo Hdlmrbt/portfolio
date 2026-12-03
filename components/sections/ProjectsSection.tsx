@@ -9,6 +9,22 @@ import { fetchGitHubStats } from '@/lib/github';
 // 🔥 PROJETS MANUELS (COMPLETS)
 const manualProjects = [
   {
+  id: 'breast-cancer-ml',
+  name: 'Breast Cancer Prediction – ML Comparative Study',
+  description:
+    'Comparison of 5 classifiers (LR, KNN, SVM, RF, DT) on the Breast Cancer Wisconsin dataset, evaluated with F1-score and ROC-AUC.',
+  tech: 'Python · Pandas · Scikit-learn',
+  link: '#',
+},
+{
+  id: 'studybuddy',
+  name: 'StudyBuddy – Multi-Agent AI Tutor',
+  description:
+    'Multi-agent system combining an MAS architecture with a RAG pipeline for personalized academic support: contextual course chat, adaptive quizzes, learning gap tracking and automated notifications (Gmail, Telegram).',
+  tech: 'FastAPI · Alpine.js · SQLite · MCP · n8n · ChromaDB · Mistral 7B',
+  link: '#',
+},
+  {
     id: 'media-asset',
     name: 'Media Asset Management System',
     description:

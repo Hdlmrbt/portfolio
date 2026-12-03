@@ -146,6 +146,21 @@ export const skillCategories: SkillCategory[] = [
 
 export const experiences: Experience[] = [
   {
+  id:          'bcp-2026',
+  role:        'Data Analyst Intern',
+  company:     'Banque Populaire (BCP)',
+  type:        'Stage',
+  period:      'July – August 2026',
+  startDate:   '2026-07-01',
+  location:    'Morocco',
+  current:     false,
+  description: [
+    'Developed a predictive AI assistant for financial management (Machine Learning + Power BI) for bank branches.',
+    'Designed classification models (Random Forest) and interactive dashboards with an alert system.',
+  ],
+  tags: ['Machine Learning', 'Random Forest', 'Power BI', 'Dashboards', 'Finance'],
+},
+  {
     id:          'harmony-2025',
     role:        'Web Development Intern',
     company:     'Harmony Technology',
@@ -200,7 +215,7 @@ export const experiences: Experience[] = [
 export const education: Education[] = [
   {
     id:          'emsi',
-    degree:      '4th Year — Génie Data & Intelligence Artificielle',
+    degree:      '5th Year — Génie Data & Intelligence Artificielle',
     institution: 'École Marocaine des Sciences de l\'Ingénieur (EMSI)',
     period:      '2024 – Present',
     location:    'Rabat, Morocco',

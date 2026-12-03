@@ -132,7 +132,7 @@ export function HeroSection() {
                 Get In Touch
               </Button>
               <motion.a
-                href="/Houda_Lamrabet_CV_final.docx"
+                href="/mon_cv.docx"
                 download
                 className="inline-flex items-center gap-2 px-8 py-3.5 text-base font-medium rounded-full bg-transparent text-[var(--text)] border border-[var(--border)] hover:border-pink-300 hover:text-pink-600 transition-all duration-200"
                 whileHover={{ scale: 1.02 }}
