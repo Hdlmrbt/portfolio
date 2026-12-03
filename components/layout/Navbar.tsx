@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { navItems } from '@/lib/data';
+import { contact, navItems } from '@/lib/data';
 
 export function Navbar() {
   const [scrolled,       setScrolled]       = useState(false);
@@ -95,10 +95,10 @@ export function Navbar() {
 
           {/* CTA */}
           <a
-            href="mailto:houdalamrabet104@gmail.com"
+            href={`mailto:${contact.email}`}
             className="hidden md:flex items-center gap-2 px-5 py-2 text-sm font-medium rounded-full bg-pink-500 text-white hover:bg-pink-600 transition-colors shadow-pink"
           >
-            Hire Me
+            PFE Inquiries
           </a>
 
           {/* Mobile hamburger */}
@@ -152,10 +152,10 @@ export function Navbar() {
                 </motion.button>
               ))}
               <a
-                href="mailto:houdalamrabet104@gmail.com"
+                href={`mailto:${contact.email}`}
                 className="mt-4 text-center px-5 py-3 text-sm font-medium rounded-full bg-pink-500 text-white hover:bg-pink-600 transition-colors shadow-pink"
               >
-                Hire Me
+                PFE Inquiries
               </a>
             </motion.nav>
           </motion.div>

@@ -13,19 +13,25 @@ import type {
 export const personalInfo = {
   name:       'Houda Lamrabet',
   title:      'Élève Ingénieure — Data & Intelligence Artificielle',
-  shortTitle: 'Data & AI Engineer',
+  shortTitle: 'Data & AI Engineering Student',
   tagline:    'Building intelligent systems, one model at a time.',
-  bio: `I'm a Data & AI Engineering student at EMSI Rabat, building at the intersection of machine learning, computer vision, and full-stack development. Starting with a foundation in network systems, I developed a deep appreciation for how infrastructure and data interconnect — a perspective that shapes how I approach AI end-to-end.
+  bio: `I'm a fifth-year Data & AI engineering student at EMSI Rabat, building at the intersection of machine learning, computer vision, and full-stack development. Starting with a foundation in network systems, I developed a deep appreciation for how infrastructure and data interconnect — a perspective that shapes how I approach AI end-to-end.
 
 From training CNN-based facial recognition systems with transfer learning, to architecting real-time environmental monitoring platforms, I bring both engineering rigor and creative curiosity to every challenge. Currently deepening my expertise in deep learning, big data pipelines, and intelligent web applications.`,
   avatarUrl:  'https://avatars.githubusercontent.com/u/188856699?v=4',
+  academicYear: '5th Year',
   roles: [
-    'Data & AI Engineer',
+    'Data & AI Student',
     'Machine Learning Developer',
     'Full-Stack Builder',
     'Computer Vision Explorer',
     'Big Data Enthusiast',
   ],
+};
+
+export const pfeInternship = {
+  status: 'Seeking a PFE internship',
+  availability: '6 months starting February 2027',
 };
 
 export const contact: ContactInfo = {
@@ -54,7 +60,7 @@ export const navItems: NavItem[] = [
 // ─── Hero Stats ────────────────────────────────────────────────────────────
 
 export const heroStats: Stat[] = [
-  { value: '3+',   label: 'Internships' },
+  { value: '4',   label: 'Internships' },
   { value: '4+',   label: 'Projects' },
   { value: '10+',  label: 'Technologies' },
   { value: 'B2',   label: 'English Level' },
@@ -63,10 +69,10 @@ export const heroStats: Stat[] = [
 // ─── About Section ─────────────────────────────────────────────────────────
 
 export const aboutNarrative = {
-  intro: `Where data meets design — I'm Houda, a Data & AI engineering student based in Salé, Morocco, passionate about building intelligent systems that bridge the gap between complex data and real-world impact.`,
+  intro: `I'm Houda, a fifth-year Data & AI engineering student at EMSI Rabat, based in Salé, Morocco. I'm looking for a final-year internship (PFE) where I can apply my skills in data analysis, machine learning, and AI development.`,
   body: `My engineering journey began in network systems (DUT at EST Salé), where I developed a systems-level mindset that now informs every model I architect and every application I deploy. This rare dual perspective — infrastructure meets intelligence — is what sets my approach apart.
 
-At EMSI Rabat, I'm specializing in machine learning, deep learning, and big data, while actively applying these in real professional contexts: from designing IoT sensor dashboards at Harmony Technology, to modernizing archive systems with NLP at SNRT, to network monitoring at Redal.
+At EMSI Rabat, I'm specializing in machine learning, deep learning, and big data. I've applied these skills during internships, including building a predictive financial assistant with machine learning and Power BI at Banque Populaire and developing a real-time IoT dashboard at Harmony Technology.
 
 I believe the best engineers don't just write code — they understand systems, think in data, and build with purpose.`,
   values: [
@@ -77,7 +83,7 @@ I believe the best engineers don't just write code — they understand systems, 
 };
 
 export const aboutStats: Stat[] = [
-  { value: '3',   label: 'Professional Internships' },
+  { value: '4',   label: 'Professional Internships' },
   { value: '4+',  label: 'Academic Projects' },
   { value: '3',   label: 'Languages Spoken' },
   { value: '2+',  label: 'Years of Engineering' },
@@ -146,20 +152,19 @@ export const skillCategories: SkillCategory[] = [
 
 export const experiences: Experience[] = [
   {
-  id:          'bcp-2026',
-  role:        'Data Analyst Intern',
-  company:     'Banque Populaire (BCP)',
-  type:        'Stage',
-  period:      'July – August 2026',
-  startDate:   '2026-07-01',
-  location:    'Morocco',
-  current:     false,
-  description: [
-    'Developed a predictive AI assistant for financial management (Machine Learning + Power BI) for bank branches.',
-    'Designed classification models (Random Forest) and interactive dashboards with an alert system.',
-  ],
-  tags: ['Machine Learning', 'Random Forest', 'Power BI', 'Dashboards', 'Finance'],
-},
+    id:          'bcp-2026',
+    role:        'Data Analyst Intern',
+    company:     'Banque Populaire (BCP)',
+    type:        'Stage',
+    period:      'July – September 2026',
+    startDate:   '2026-07-01',
+    location:    'Morocco',
+    description: [
+      'Developed a predictive AI assistant for financial management (Machine Learning + Power BI) for bank branches.',
+      'Designed classification models (Random Forest) and interactive dashboards with an alert system.',
+    ],
+    tags: ['Machine Learning', 'Random Forest', 'Power BI', 'Dashboards', 'Finance'],
+  },
   {
     id:          'harmony-2025',
     role:        'Web Development Intern',
@@ -168,7 +173,6 @@ export const experiences: Experience[] = [
     period:      'June 2025',
     startDate:   '2025-06-01',
     location:    'Morocco',
-    current:     true,
     description: [
       'Designed an integrated data visualization system for distilled water reservoirs in a desalination station.',
       'Built a real-time monitoring interface communicating directly with IoT sensors.',
@@ -215,7 +219,7 @@ export const experiences: Experience[] = [
 export const education: Education[] = [
   {
     id:          'emsi',
-    degree:      '5th Year — Génie Data & Intelligence Artificielle',
+    degree:      `${personalInfo.academicYear} — Génie Data & Intelligence Artificielle`,
     institution: 'École Marocaine des Sciences de l\'Ingénieur (EMSI)',
     period:      '2024 – Present',
     location:    'Rabat, Morocco',

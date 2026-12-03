@@ -5,7 +5,7 @@ import { motion } from 'framer-motion';
 import { type LucideIcon, Send, Mail, Phone, MapPin, Github, Linkedin, CheckCircle, AlertCircle } from 'lucide-react';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { Button } from '@/components/ui/Button';
-import { contact, socialLinks } from '@/lib/data';
+import { contact, pfeInternship, socialLinks } from '@/lib/data';
 
 interface FormState {
   name:    string;
@@ -72,7 +72,7 @@ export function ContactSection() {
         <SectionHeader
           eyebrow="Contact"
           title="Let&apos;s work together"
-          subtitle="Open to internships, collaborations, and full-time opportunities. Let&apos;s build something great."
+          subtitle="Have a final-year internship opportunity? I’d love to hear about your team and project."
         />
 
         <div className="grid lg:grid-cols-[380px,1fr] gap-10">
@@ -142,11 +142,11 @@ export function ContactSection() {
               <div className="absolute top-0 right-0 w-32 h-32 rounded-full bg-white/10 blur-2xl" />
               <div className="relative">
                 <div className="flex items-center gap-2 mb-3">
-                  <span className="w-2.5 h-2.5 rounded-full bg-green-300 animate-pulse" />
-                  <span className="text-sm font-semibold">Available for opportunities</span>
+                  <span className="w-2.5 h-2.5 rounded-full bg-green-300 animate-pulse" aria-hidden="true" />
+                  <span className="text-sm font-semibold">{pfeInternship.status}</span>
                 </div>
-                <p className="text-xs text-white/70 leading-relaxed">
-                  Seeking internships in AI/ML, data science, or full-stack roles. Open to remote and Morocco-based positions.
+                <p className="text-sm text-white leading-relaxed">
+                  {pfeInternship.availability}, with a focus on data analysis, machine learning, and AI.
                 </p>
               </div>
             </div>

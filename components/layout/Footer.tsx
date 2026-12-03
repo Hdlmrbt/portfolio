@@ -1,5 +1,5 @@
 import { type LucideIcon, Github, Linkedin, Mail, Heart } from 'lucide-react';
-import { contact, socialLinks } from '@/lib/data';
+import { contact, personalInfo, socialLinks } from '@/lib/data';
 
 const iconMap: Record<string, LucideIcon> = {
   github:   Github,
@@ -20,7 +20,7 @@ export function Footer() {
               Houda Lamrabet
             </p>
             <p className="text-sm text-white/50">
-              Data & AI Engineer · {contact.location}
+              {personalInfo.shortTitle} · {contact.location}
             </p>
           </div>
 

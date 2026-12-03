@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { Inter, Playfair_Display } from 'next/font/google';
+import { personalInfo, pfeInternship } from '@/lib/data';
 import './globals.css';
 
 const inter = Inter({
@@ -17,23 +18,26 @@ const playfair = Playfair_Display({
   style:    ['normal', 'italic'],
 });
 
+const portfolioTitle = `${personalInfo.name} | ${personalInfo.shortTitle}`;
+const portfolioDescription = `Fifth-year Data & AI engineering student at EMSI Rabat seeking a final-year internship (PFE) for ${pfeInternship.availability}.`;
+
 export const metadata: Metadata = {
-  title:       'Houda Lamrabet — Data & AI Engineer',
-  description: 'Portfolio of Houda Lamrabet, Data & AI Engineering student at EMSI Rabat. Specializing in machine learning, computer vision, and full-stack development.',
-  keywords:    ['Data Engineer', 'AI', 'Machine Learning', 'Computer Vision', 'EMSI', 'Rabat', 'Morocco', 'Portfolio'],
+  title:       portfolioTitle,
+  description: portfolioDescription,
+  keywords:    ['Stage PFE', 'PFE Internship', 'Data Analysis', 'AI', 'Machine Learning', 'EMSI', 'Rabat', 'Morocco', 'Portfolio'],
   authors:     [{ name: 'Houda Lamrabet' }],
   creator:     'Houda Lamrabet',
   openGraph: {
     type:        'website',
     locale:      'en_US',
-    title:       'Houda Lamrabet — Data & AI Engineer',
-    description: 'Building intelligent systems at the intersection of machine learning and full-stack development.',
+    title:       portfolioTitle,
+    description: portfolioDescription,
     siteName:    'Houda Lamrabet Portfolio',
   },
   twitter: {
     card:        'summary_large_image',
-    title:       'Houda Lamrabet — Data & AI Engineer',
-    description: 'Building intelligent systems at the intersection of machine learning and full-stack development.',
+    title:       portfolioTitle,
+    description: portfolioDescription,
   },
   robots: {
     index:  true,

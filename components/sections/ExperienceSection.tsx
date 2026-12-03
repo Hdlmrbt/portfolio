@@ -104,7 +104,7 @@ export function ExperienceSection() {
         <SectionHeader
           eyebrow="Experience"
           title="Professional journey"
-          subtitle="Three internships across web development, data systems, and network engineering."
+          subtitle="Internships in data analysis, web development, and network engineering."
         />
 
         {/* Experience Timeline */}

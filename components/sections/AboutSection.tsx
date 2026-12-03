@@ -20,7 +20,6 @@ export function AboutSection() {
         <SectionHeader
           eyebrow="About Me"
           title="Where data meets design"
-          subtitle="Engineering student turned ML practitioner — building systems that think."
         />
 
         <div className="grid lg:grid-cols-2 gap-12 items-start">

@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { ArrowDown, Download, Send, Github, Linkedin } from 'lucide-react';
 import { Typewriter } from '@/components/ui/AnimatedText';
 import { Button } from '@/components/ui/Button';
-import { personalInfo, contact, heroStats, socialLinks } from '@/lib/data';
+import { heroStats, personalInfo, pfeInternship } from '@/lib/data';
 
 // Floating particle component
 function Particle({ style }: { style: React.CSSProperties }) {
@@ -75,9 +75,9 @@ export function HeroSection() {
           >
             {/* Availability badge */}
             <motion.div variants={itemVariants} className="inline-flex mb-6">
-              <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-medium bg-pink-100 text-pink-700 border border-pink-200">
-                <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse" />
-                Open to opportunities · Morocco &amp; Remote
+              <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-medium bg-pink-100 text-pink-700 border border-pink-200">
+                <span className="w-1.5 h-1.5 shrink-0 rounded-full bg-green-400 animate-pulse" aria-hidden="true" />
+                {pfeInternship.status}
               </span>
             </motion.div>
 
@@ -106,12 +106,10 @@ export function HeroSection() {
               variants={itemVariants}
               className="text-[var(--text-2)] text-base md:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8 text-balance"
             >
-              Building intelligent systems at the intersection of{' '}
-              <span className="text-[var(--text)] font-medium">machine learning</span>,{' '}
-              <span className="text-[var(--text)] font-medium">computer vision</span>, and{' '}
-              <span className="text-[var(--text)] font-medium">full-stack development</span>.
-              Currently studying at{' '}
-              <span className="text-pink-600 font-medium">EMSI Rabat</span>.
+              I&apos;m a {personalInfo.academicYear.toLowerCase()} Data &amp; AI engineering student at{' '}
+              <span className="text-pink-600 font-medium">EMSI Rabat</span>, with hands-on experience
+              in data analysis, machine learning, and Power BI. Available for{' '}
+              <span className="text-[var(--text)] font-medium">{pfeInternship.availability}</span>.
             </motion.p>
 
             {/* CTA Buttons */}
@@ -129,10 +127,10 @@ export function HeroSection() {
                   document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
                 }}
               >
-                Get In Touch
+                Discuss a PFE Internship
               </Button>
               <motion.a
-                href="/mon_cv.docx"
+                href="/HoudaLamrabet_CV2026.pdf"
                 download
                 className="inline-flex items-center gap-2 px-8 py-3.5 text-base font-medium rounded-full bg-transparent text-[var(--text)] border border-[var(--border)] hover:border-pink-300 hover:text-pink-600 transition-all duration-200"
                 whileHover={{ scale: 1.02 }}
@@ -219,8 +217,7 @@ export function HeroSection() {
                 animate={{ y: [0, 6, 0] }}
                 transition={{ duration: 3.5, repeat: Infinity, ease: 'easeInOut', delay: 0.5 }}
               >
-                <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
-                <span>4th Year EMSI</span>
+                <span>{personalInfo.academicYear} at EMSI</span>
               </motion.div>
             </div>
 
